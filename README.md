@@ -90,11 +90,4 @@ This project strengthened my analytical thinking and dashboard design skills.
 
 ---
 
-## 🚀 Future Improvements
-- Automate data refresh using Power Query
-- Add profit & cost analysis
-- Migrate dashboard to Power BI or Tableau for scalability
 
----
-
-⭐ *If you found this project useful, feel free to star the repository!*
